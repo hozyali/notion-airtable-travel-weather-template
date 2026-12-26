@@ -1,0 +1,13 @@
+Trip,Destination,Country,Month,Status,Start date,End date,Avg high C,Avg low C,Avg high F,Avg low F,Rain mm,Rainy days,Humidity pct,Sunshine h per day,Comfort score 1-10,Weather verdict,Packing notes,Climate guide URL,Notes
+Bali honeymoon,Bali,Indonesia,June,Idea,,,27.0,22.6,80.6,72.7,53.5,9.9,85,9.8,5,Mixed,t-shirts + light layers; umbrella + rain shell; sunscreen/sunglasses,https://worldweatherweb.com/weather/bali/june/,
+Kyoto in late spring,Kyoto,Japan,May,Idea,,,21.7,11.6,71.1,52.9,140.0,10.8,80,6.6,5,Mixed,t-shirts + light layers; umbrella + rain shell,https://worldweatherweb.com/weather/kyoto/may/,
+Paris long weekend,Paris,France,September,Planned,,,21.4,10.3,70.5,50.5,42.1,8.8,76,9.1,7,Good,t-shirts + light layers; umbrella + rain shell; sunscreen/sunglasses,https://worldweatherweb.com/weather/paris/september/,
+Amalfi Coast summer,Amalfi,Italy,June,Idea,,,23.6,21.5,74.5,70.7,30.1,5.8,75,13.6,8,Excellent,t-shirts + light layers; sunscreen/sunglasses,https://worldweatherweb.com/weather/amalfi/june/,
+Reykjavik northern-lights trip,Reykjavik,Iceland,February,Idea,,,1.8,-1.9,35.2,28.6,152.2,18.4,91,2.2,1,Harsh,insulated coat + thermals; hat/gloves; waterproof jacket,https://worldweatherweb.com/weather/reykjavik/february/,
+Cape Town spring,Cape Town,South Africa,November,Idea,,,19.2,15.8,66.6,60.4,29.7,5.2,78,12.4,8,Excellent,long sleeves + mid-weight jacket; sunscreen/sunglasses,https://worldweatherweb.com/weather/cape-town/november/,
+New York in September,New York City,United States,September,Planned,,,23.2,18.0,73.8,64.4,96.7,9.2,77,9.2,7,Good,t-shirts + light layers; umbrella + rain shell; sunscreen/sunglasses,https://worldweatherweb.com/weather/new-york-city/september/,
+Bangkok dry season,Bangkok,Thailand,January,Idea,,,33.1,20.4,91.6,68.7,16.5,3.1,64,7.0,5,Mixed,light breathable clothing; sunscreen/sunglasses,https://worldweatherweb.com/weather/bangkok/january/,
+Auckland summer,Auckland,New Zealand,December,Idea,,,21.3,15.4,70.3,59.7,80.7,10.9,76,10.1,7,Good,t-shirts + light layers; umbrella + rain shell; sunscreen/sunglasses,https://worldweatherweb.com/weather/auckland/december/,
+Marrakech in spring,Marrakech,Morocco,March,Idea,,,22.5,7.9,72.5,46.2,39.7,6.2,56,10.1,7,Good,t-shirts + light layers; sunscreen/sunglasses,https://worldweatherweb.com/weather/marrakech/march/,
+Santorini shoulder season,Santorini,Greece,September,Idea,,,25.1,23.0,77.2,73.4,17.7,2.9,73,11.6,7,Good,t-shirts + light layers; sunscreen/sunglasses,https://worldweatherweb.com/weather/santorini/september/,
+Calgary summer (Rockies gateway),Calgary,Canada,July,Idea,,,23.4,9.7,74.1,49.5,58.2,11.8,62,12.2,7,Good,t-shirts + light layers; umbrella + rain shell; sunscreen/sunglasses,https://worldweatherweb.com/weather/calgary/july/,
